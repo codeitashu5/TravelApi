@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+  <route>
+    <id>xml-001</id>
+    <start_destination>New York</start_destination>
+    <end_destination>Boston</end_destination>
+    <start_time>2025-02-06T08:00:00Z</start_time>
+    <end_time>2025-02-06T12:30:00Z</end_time>
+    <price>89.99</price>
+  </route>
+  <route>
+    <id>xml-002</id>
+    <start_destination>New York</start_destination>
+    <end_destination>Boston</end_destination>
+    <start_time>2025-02-06T14:00:00Z</start_time>
+    <end_time>2025-02-06T18:45:00Z</end_time>
+    <price>95.50</price>
+  </route>
+  <route>
+    <id>xml-003</id>
+    <start_destination>Chicago</start_destination>
+    <end_destination>Detroit</end_destination>
+    <start_time>2025-02-06T09:30:00Z</start_time>
+    <end_time>2025-02-06T14:00:00Z</end_time>
+    <price>65.00</price>
+  </route>
+  <route>
+    <id>xml-004</id>
+    <start_destination>Los Angeles</start_destination>
+    <end_destination>San Francisco</end_destination>
+    <start_time>2025-02-06T06:00:00Z</start_time>
+    <end_time>2025-02-06T15:00:00Z</end_time>
+    <price>120.00</price>
+  </route>
+  <route>
+    <id>xml-005</id>
+    <start_destination>New York</start_destination>
+    <end_destination>Philadelphia</end_destination>
+    <start_time>2025-02-06T10:00:00Z</start_time>
+    <end_time>2025-02-06T12:00:00Z</end_time>
+    <price>45.00</price>
+  </route>
+</routes>
